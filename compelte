@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+// Declare your function here
+void printNumbers(){
+    printf("1 2 3 4 5\n");
+}
+
+int main() {
+    // Call your function twice here
+    printNumbers();
+    printNumbers();
+    
+    return 0;
+}
